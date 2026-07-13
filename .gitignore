@@ -1,0 +1,33 @@
+# Virtual environment
+.venv/
+venv/
+ENV/
+env/
+
+# IDEs and Editors
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+
+# Python cache & build files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Operating System files
+.DS_Store
+Thumbs.db
+
+# Large Dataset Files (Optional: Keep it ignored if you want users to download it manually)
+# Iris.csv
+
+# Model Checkpoints (Keep these ignored if you plan to track them via Git LFS, or remove these lines if they are small enough to commit directly)
+# *.h5
+# *.pkl
